@@ -1,0 +1,382 @@
+/* Responsive */
+
+@media (max-width: 1080px) {
+  .nav-link {
+    padding: 8px 9px;
+    font-size: 0.58rem;
+  }
+
+  .letter-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 38px;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .memory-card-1,
+  .memory-card-4,
+  .memory-card-6 {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 920px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .letter-grid,
+  .gift-feature,
+  .christmas-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .envelope-column {
+    position: relative;
+    top: 0;
+  }
+
+  .envelope-shell {
+    max-width: 460px;
+  }
+
+  .letter-teaser {
+    min-height: 300px;
+  }
+
+  .gift-box {
+    height: 350px;
+  }
+
+  .tree-stage-frame {
+    min-height: 420px;
+    max-width: 560px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .tree-stage {
+    align-items: center;
+  }
+
+  .christmas-copy {
+    width: 100%;
+  }
+
+  .wishes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wish-card:last-child {
+    grid-column: span 2;
+  }
+
+  .wish-card:last-child .card-stage {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    padding: 10px 12px;
+  }
+
+  .brand-text em {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 130px;
+    padding-bottom: 100px;
+  }
+
+  .hero-sub {
+    max-width: 92%;
+  }
+
+  .hero-ornament-c {
+    display: none;
+  }
+
+  .hero-meta {
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    letter-spacing: 0.2em;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+
+  .intro-screen {
+    padding: 64px 16px 48px;
+  }
+
+  .intro-lights {
+    top: 5%;
+    left: 8%;
+    right: 8%;
+  }
+
+  .intro-lights span:nth-child(even) {
+    display: none;
+  }
+
+  .intro-tree {
+    opacity: 0.1;
+    width: 140px;
+  }
+
+  .gift-stage {
+    height: clamp(220px, 36vh, 300px);
+  }
+
+  .intro-footer {
+    gap: 10px;
+    letter-spacing: 0.24em;
+    bottom: 16px;
+  }
+
+  .intro-footer span:nth-child(2) {
+    display: none;
+  }
+
+  .music-dock {
+    right: 12px;
+    bottom: 12px;
+    padding: 7px 12px 7px 7px;
+    gap: 10px;
+  }
+
+  .music-info {
+    min-width: 0;
+  }
+
+  .music-title {
+    max-width: 92px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.52rem;
+  }
+
+  .music-volume input[type='range'] {
+    display: none;
+  }
+
+  .memory-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .memory-card-1,
+  .memory-card-4,
+  .memory-card-6 {
+    grid-column: span 1;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .memory-card-1 .memory-card-body,
+  .memory-card-4 .memory-card-body,
+  .memory-card-6 .memory-card-body {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 18px 20px 20px;
+  }
+
+  .memory-card-1 .memory-media,
+  .memory-card-4 .memory-media,
+  .memory-card-6 .memory-media {
+    aspect-ratio: 3 / 4;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px 20px 22px;
+  }
+
+  .lightbox-info h3 {
+    font-size: 1.3rem;
+  }
+
+  .lightbox-nav {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .wishes-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wish-card:last-child {
+    grid-column: span 1;
+  }
+
+  .wish-card:last-child .card-stage {
+    max-width: none;
+  }
+
+  .countdown {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 380px;
+  }
+
+  .countdown-unit {
+    padding: 16px 8px 13px;
+  }
+
+  .countdown-value {
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+  }
+
+  .newyear-letter {
+    margin-top: 34px;
+  }
+
+  .tree-stage-notes {
+    gap: 14px;
+    font-size: 0.48rem;
+  }
+
+  .tree-stage-frame {
+    min-height: 380px;
+  }
+
+  .finale-actions .btn,
+  .newyear-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .finale-actions,
+  .newyear-actions {
+    width: min(360px, 100%);
+  }
+
+  .letter-paper {
+    padding: 24px 20px;
+  }
+
+  .letter-body p {
+    line-height: 1.85;
+  }
+
+  .affirmation {
+    padding: 9px 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .letter-signoff {
+    align-items: flex-end;
+  }
+}
+
+@media (max-width: 460px) {
+  .hero-title {
+    font-size: clamp(2.5rem, 12vw, 3.4rem);
+  }
+
+  .hero-title-script {
+    font-size: 1.14em;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .gift-stage {
+    width: min(300px, 86vw);
+  }
+
+  .gift-box {
+    width: min(300px, 84vw);
+    height: 320px;
+  }
+
+  .intro-footer {
+    font-size: 0.46rem;
+  }
+
+  .music-info {
+    display: none;
+  }
+
+  .music-dock {
+    padding: 7px;
+  }
+
+  .tree-stage-frame {
+    min-height: 330px;
+  }
+
+  .tree-stage-caption p {
+    font-size: 0.7rem;
+  }
+
+  .greeting-card {
+    height: 246px;
+  }
+
+  .newyear-title {
+    font-size: clamp(2rem, 11vw, 2.8rem);
+  }
+
+  .countdown {
+    max-width: 320px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .intro-aurora,
+  .gift-stage-glow,
+  .music-dock.is-playing .music-toggle,
+  .intro-lights span,
+  .intro-stars span,
+  .heart-fill,
+  .heart-outline,
+  .wish-orb-core,
+  .wish-orb-ring,
+  .hero-ornament,
+  .heart-spark {
+    animation: none !important;
+  }
+
+  .heart-outline {
+    stroke-dashoffset: 0;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
